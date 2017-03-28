@@ -15,7 +15,7 @@
             take a step back in the level of complexity. Having the graphic available at the time of modeling is very helpful 
             to ensure the appropriate smoothing term is selected. The app also accomodates cross sectional data, if no random effects are selected. Packages utilized by this
            app include: <code> shiny </code>, <code> tidyverse</code>, <code> ggplot2</code>, <code> mgcv</code>, 
-           <code> shinyBS</code>, <code> lme4</code>, and <code> AICcmodavg</code>. 
+           <code> shinyBS</code>, <code> lme4</code>, and <code> AICcmodavg</code>. The default data for this app is the [toenail](https://www.hsph.harvard.edu/fitzmaur/ala2e/toenail.txt) dataset.  Feel free to upload your own data and try it out!
             </p>  <p>I would like to continue to develop this app so it can be both educational and useful to the common statistician.
             </p> 
             <p> Please contact
