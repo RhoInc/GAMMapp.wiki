@@ -6,8 +6,7 @@
             suiting both cross sectional and repeated measures data sets.  Many outcome distributions are accommodated, 
             as well as various model parameters. 
             </p> <p> The results of these models can be visualized by plotting the predicted values of the fixed effects terms.
-            These visualizations are useful within clinical trials research, where seasonal patterns are studied (see image to the 
-<a href="http://www.jacionline.org/article/S0091-6749(16)30883-1/abstract" target="_top">right</a>).  Additionally,
+            These visualizations are useful within clinical trials research, where data is often collected over time and/or seasonal patterns are studied.  Additionally,
             nested models can be compared using anova() to assess the significance of different parameters or smoothed
             terms.  </p>
             <p> Crafting your model is somewhat of an art. It is helpful to begin with a linear 
