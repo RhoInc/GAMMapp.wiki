@@ -13,7 +13,7 @@
             representation of the data and slowly add complexity. For this purpose, this app offers a side-by-side linear and 
             non-linear model for comparison purposes.  Occasionally, convergence issues arise, a signal to  
             take a step back in the level of complexity. Having the graphic available at the time of modeling is very helpful 
-            to ensure the appropriate smoothing term is selected. The app also accomodates cross sectional data, if no random effects are selected. Packgaes utilized by this
+            to ensure the appropriate smoothing term is selected. The app also accomodates cross sectional data, if no random effects are selected. Packages utilized by this
            app include: <code> shiny </code>, <code> tidyverse</code>, <code> ggplot2</code>, <code> mgcv</code>, 
            <code> shinyBS</code>, <code> lme4</code>, and <code> AICcmodavg</code>. 
             </p>  <p>I would like to continue to develop this app so it can be both educational and useful to the common statistician.
